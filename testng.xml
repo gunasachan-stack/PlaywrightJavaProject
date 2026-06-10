@@ -1,0 +1,10 @@
+<suite name="PlaywriteSuite">
+	<test name="Basetest">
+        <classes>
+            <class name="test.Firsttest"/>
+              <class name="LoginTest.Firsttest"/>
+        </classes>
+	
+	</test>
+	
+</suite>
